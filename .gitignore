@@ -1,1 +1,8 @@
 game
+
+obj
+bin
+dist
+
+# Cecil dump output (regenerable from tools/InteropDump)
+dumps
