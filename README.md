@@ -11,7 +11,13 @@ RJ01389782のゲーム内PCでDOOMを遊べるBepInEx plugin
 
 - BepInExをRJ01389782のゲームディレクトリに展開
 - `SecretMassacreDoom-v*.zip` の内容を `<game>/BepInEx/plugins/SecretMassacreDoom/`に展開
-- DOOMのWAD (`DOOM1.WAD`等)を`<game>/BepInEx/plugins/SecretMassacreDoom/`に配置
+- DOOMのWADを`<game>/BepInEx/plugins/SecretMassacreDoom/`に配置
+  - 以下のファイル名を上から順に探索し、最初に見つかったものを使用する
+    - `DOOM1.WAD`
+    - `FREEDOOM1.WAD`
+    - `DOOM.WAD`
+    - `DOOM2.WAD`
+    - `FREEDOOM2.WAD`
 
 ## 遊び方
 
